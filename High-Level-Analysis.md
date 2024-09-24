@@ -1,8 +1,9 @@
 # High-Level Diagram
-![High-Level Diagram](https://github.com/user-attachments/assets/e21f4283-b724-472b-b810-0ee18d596642)
+![swe drawio](https://github.com/user-attachments/assets/58bf1b12-6ae3-40e9-a7cf-c22a72127068)
 # User Personas
 ## User:
-In our program, users are individuals with disabilities who want to check subway stations' real-time information about accessible facilities such as elevators and ramps. Users can register on our platform and manage their personal information. In addition, users can view subway stations by their preferred filters, such as operational elevators or step-free access, and see detailed information including location, accessibility status, and potential alternate routes. Users can also review a particular subway station in case of an elevator failure, providing feedback for other users. Moreover, users have the ability to message and communicate with others on the platform, sharing tips and experiences regarding subway accessibility.
+In our program, users are individuals with disabilities who 
+want to check subway stations' real-time information about accessible facilities such as elevators and ramps. Users can register on our platform and manage their personal information. In addition, users can view subway stations by their preferred filters, such as operational elevators or step-free access, and see detailed information including location, accessibility status, and potential alternate routes. Users can also review a particular subway station in case of an elevator failure, providing feedback for other users. Moreover, users have the ability to message and communicate with others on the platform, sharing tips and experiences regarding subway accessibility.
 
 ## Administrator:
 We will have an administrator for our platform who will be responsible for managing, overseeing, and moderating the operations, content, and users of the platform to ensure its smooth functioning and compliance with rules.
