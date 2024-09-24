@@ -16,7 +16,7 @@ The administrator monitors the platform to prevent spam, abusive comments, or of
 
 # Epics
 ## Administrator
-### User Management - Administrator
+### User Management
 - As an admin, I should be able to update reviews or messages that have been reported by users for inappropriate content or misinformation.
 - As an admin, I should be able to broadcast notifications to all users regarding important updates, such as station-wide accessibility issues or platform changes.
 - As an admin, I should be able to ban users who are not respectful or post derogatory content, ensuring the integrity and safety of the platform.
@@ -58,7 +58,7 @@ The administrator monitors the platform to prevent spam, abusive comments, or of
 - As a user, I want to know the fastest subway route to my destination
 - As a user, I want to know the fastest route to the nearest accessible subway station
 
-### Look for Current Status/Real-Time Info
+### Real-time station status
 - As a user, I want up to date information so that I may go to the nearest operational accessible subway station
 - As a user, I want real-time information about stoppages and shortages affecting the subway system.
 - As a user, I want to be able to notify other riders of possible delays as I am experiencing them.
@@ -73,7 +73,7 @@ The administrator monitors the platform to prevent spam, abusive comments, or of
 - As a user, I want to be able to favorite a map/ route. The favorited map/ route can be easily accessed in the favorites tab.
 - As a user, I want to be able to unfavorite a map/ route.
 
-### Message People (Block People)
+### Message People
 - As a user, I want to send and receive messages.
 - As a user, I want to block/unblock users to control who contacts me.
 - As a user, I want notifications for new messages.
