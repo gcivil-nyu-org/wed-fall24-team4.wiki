@@ -64,7 +64,7 @@ The administrator monitors the platform to prevent spam, abusive comments, or of
 - As a user, I want to be able to notify other riders of possible delays as I am experiencing them.
  -As a user, I want to know if there are problems with accessibility features at a given subway station
 
-### Review station
+### Review
 - As a user, I want to be able to like and review a subway station.
 - As a user, I want to be able to edit/delete any reviews I have submitted.
 - As an administrator, I want to be able to delete any reviews users have submitted.
